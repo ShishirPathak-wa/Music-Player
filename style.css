@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #232526, #414345);
+    color: #fff;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#outer {
+    display: flex;
+    width: 90%;
+    height: 90%;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(8px);
+    overflow: hidden;
+}
+
+
+#left {
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+#right {
+    width: 15%;
+    background: rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-direction: column;    
+    justify-content: flex-start; 
+    align-items: flex-start;     
+    padding-left: 20px;         
+    padding-top: 20px;           
+    text-align: left;            
+}
+
+
+
+
+
+#music-player {
+    width: 320px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+#music-player:hover {
+    transform: scale(1.02);
+}
+
+
+#DisplayImage {
+    width: 90%;
+    height: 280px; 
+    object-fit: cover; 
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+
+#DisplayName {
+    font-size: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+
+#slider, 
+#volume-slider {
+    width: 90%;
+    accent-color: #00adb5;
+    cursor: pointer;
+}
+
+#music-player div i {
+    font-size: 45px;
+    margin: 0 10px;
+    cursor: pointer;
+    color: #00adb5;
+    transition: transform 0.2s, color 0.2s;
+}
+
+#music-player div i:hover {
+    transform: scale(1.15);
+    color: #03e9f4;
+}
